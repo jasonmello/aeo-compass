@@ -52,6 +52,14 @@ Never: buying links, PBNs, mass link exchanges, comment spam.
 ## 6. Measure
 
 - Ask AI assistants the questions in `aeo/questions.md` (ChatGPT with search, Perplexity, Gemini, Copilot, Claude) and note whether they cite the site, in what position and which page. Repeat monthly.
+- Keep the citation test honest:
+  - **Split branded from discovery questions.** "Best app for X" measures whether buyers find the site; "What is <brand>?" only measures whether the AI knows it. Report them separately; branded answers inflate the score.
+  - **Check branded answers for errors**: outdated prices, features that don't exist, confusion with another company. For each error, note the page the AI cited and fix it at that source (the site, app store listing, G2/Capterra, directories).
+  - **Record mention, citation (with link) and recommendation as three separate results**, plus the position.
+  - **Test in the consumer apps, not the API.** The apps search the web and use location and account memory; an API call without the web search tool answers from training data only. For local businesses, test from the customer's region.
+  - **Save the URLs each answer cites.** Domains that keep showing up for the niche ("best X" lists, Reddit threads, YouTube videos) are the targets for section 4.
+  - Start with the 10–30 questions in `aeo/questions.md`, phrased the way customers talk (support tickets, reviews, Reddit), before scaling to hundreds.
+- **Developer products (SDK, API, CLI, agent skill):** ask a coding agent, in an empty folder, to install and use the product from the public docs only. Where it gets stuck or copies an outdated example is what to fix in the docs. Repeat after each major release.
 - Search Console and Bing Webmaster: impressions, queries, indexed pages.
 - **Bing Webmaster → AI Performance** (https://www.bing.com/webmasters/aiperformance): citations in Copilot and in Bing's AI summaries per page, plus the grounding queries. Compare month over month. It has no clicks and covers only the Microsoft ecosystem.
 - Analytics: traffic with referrer `chatgpt.com`/`chat.openai.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`, `claude.ai`. ChatGPT usually adds `utm_source=chatgpt.com`.
