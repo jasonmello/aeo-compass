@@ -7,6 +7,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - License changed from MIT to Apache 2.0, with a NOTICE file that redistributions must keep. Versions released before this change stay available under MIT.
 - `references/off-page.md`: Brave Search now points to the URL form at `search.brave.com/submit-url`, described as a re-fetch request (unconfirmed whether it accepts pages Brave doesn't know yet).
 - `references/technical.md` and the audit's firewall hint: covers Vercel's AI Bots ruleset (AI Crawlers vs AI Assistants) and Cloudflare's AI Crawler and Agent access policies. Dropped the claim that Cloudflare blocks AI bots by default; per its current docs, new domains allow them.
+- `references/off-page.md` (Measure): split branded from discovery questions, check branded answers for wrong facts and fix them at the cited source, record mention, citation and recommendation separately, test in the consumer apps rather than the API, save cited URLs, and test developer products by having a coding agent install them from the docs alone.
 
 ## [1.1.0] - 2026-11-15
 
